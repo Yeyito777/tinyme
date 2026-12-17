@@ -1,0 +1,144 @@
+{"group": "copy", "context": ["send me just the bit in brackets [mango]"], "accept": ["mango"], "reject": ["kiwi"]}
+{"group": "choices", "context": ["kiwi or mango? reply with the second one"], "accept": ["mango"], "reject": ["kiwi"]}
+{"group": "recall", "context": ["my locker label is kiwi", "got it", "i'm at the gym now", "have fun!", "what label do i look for again?"], "accept": ["kiwi"], "reject": ["mango"]}
+{"group": "corrections", "context": ["put me down for kiwi", "done", "wait i meant mango", "updated", "what am i down for now?"], "accept": ["mango"], "reject": ["kiwi"]}
+{"group": "two_people", "context": ["maya likes kiwi and leo likes mango. what does leo like?"], "accept": ["mango"], "reject": ["kiwi"]}
+{"group": "copy", "context": ["send me just the bit in brackets [silver]"], "accept": ["silver"], "reject": ["gold"]}
+{"group": "choices", "context": ["silver or gold? reply with the first one"], "accept": ["silver"], "reject": ["gold"]}
+{"group": "recall", "context": ["my locker label is gold", "got it", "i'm at the gym now", "have fun!", "what label do i look for again?"], "accept": ["gold"], "reject": ["silver"]}
+{"group": "corrections", "context": ["put me down for gold", "done", "wait i meant silver", "updated", "what am i down for now?"], "accept": ["silver"], "reject": ["gold"]}
+{"group": "two_people", "context": ["finn likes silver and zoe likes gold. what does finn like?"], "accept": ["silver"], "reject": ["gold"]}
+{"group": "copy", "context": ["send me just the bit in brackets [tulip]"], "accept": ["tulip"], "reject": ["rose"]}
+{"group": "choices", "context": ["tulip or rose? reply with the first one"], "accept": ["tulip"], "reject": ["rose"]}
+{"group": "recall", "context": ["my locker label is tulip", "got it", "i'm at the gym now", "have fun!", "what label do i look for again?"], "accept": ["tulip"], "reject": ["rose"]}
+{"group": "corrections", "context": ["put me down for tulip", "done", "wait i meant rose", "updated", "what am i down for now?"], "accept": ["rose"], "reject": ["tulip"]}
+{"group": "two_people", "context": ["iris likes tulip and ben likes rose. what does ben like?"], "accept": ["rose"], "reject": ["tulip"]}
+{"group": "copy", "context": ["send me just the bit in brackets [rock]"], "accept": ["rock"], "reject": ["jazz"]}
+{"group": "choices", "context": ["jazz or rock? reply with the second one"], "accept": ["rock"], "reject": ["jazz"]}
+{"group": "recall", "context": ["my locker label is rock", "got it", "i'm at the gym now", "have fun!", "what label do i look for again?"], "accept": ["rock"], "reject": ["jazz"]}
+{"group": "corrections", "context": ["put me down for rock", "done", "wait i meant jazz", "updated", "what am i down for now?"], "accept": ["jazz"], "reject": ["rock"]}
+{"group": "two_people", "context": ["omar likes jazz and nia likes rock. what does omar like?"], "accept": ["jazz"], "reject": ["rock"]}
+{"group": "copy", "context": ["mic check?", "ready", "echo this word exactly please: lime"], "accept": ["lime"], "reject": ["lemon"]}
+{"group": "choices", "context": ["options are lemon and lime.", "which should i go with?", "pick the second option and tell me its name"], "accept": ["lime"], "reject": ["lemon"]}
+{"group": "recall", "context": ["i named my playlist lemon", "nice name", "my album is called lime", "cool", "what was my playlist called?"], "accept": ["lemon"], "reject": ["lime"]}
+{"group": "corrections", "context": ["my nickname is lemon. sorry typo, it's lime. what's my nickname?"], "accept": ["lime"], "reject": ["lemon"]}
+{"group": "two_people", "context": ["maya picked lemon", "and the other person?", "leo picked lime", "got it", "what did maya pick?"], "accept": ["lemon"], "reject": ["lime"]}
+{"group": "copy", "context": ["mic check?", "ready", "echo this word exactly please: cricket"], "accept": ["cricket"], "reject": ["tennis"]}
+{"group": "choices", "context": ["options are cricket and tennis.", "which should i go with?", "pick the first option and tell me its name"], "accept": ["cricket"], "reject": ["tennis"]}
+{"group": "recall", "context": ["i named my playlist tennis", "nice name", "my album is called cricket", "cool", "what was my playlist called?"], "accept": ["tennis"], "reject": ["cricket"]}
+{"group": "corrections", "context": ["my nickname is tennis. sorry typo, it's cricket. what's my nickname?"], "accept": ["cricket"], "reject": ["tennis"]}
+{"group": "two_people", "context": ["finn picked cricket", "and the other person?", "zoe picked tennis", "got it", "what did zoe pick?"], "accept": ["tennis"], "reject": ["cricket"]}
+{"group": "copy", "context": ["mic check?", "ready", "echo this word exactly please: maple"], "accept": ["maple"], "reject": ["pine"]}
+{"group": "choices", "context": ["options are maple and pine.", "which should i go with?", "pick the first option and tell me its name"], "accept": ["maple"], "reject": ["pine"]}
+{"group": "recall", "context": ["i named my playlist maple", "nice name", "my album is called pine", "cool", "what was my playlist called?"], "accept": ["maple"], "reject": ["pine"]}
+{"group": "corrections", "context": ["my nickname is maple. sorry typo, it's pine. what's my nickname?"], "accept": ["pine"], "reject": ["maple"]}
+{"group": "two_people", "context": ["iris picked maple", "and the other person?", "ben picked pine", "got it", "what did iris pick?"], "accept": ["maple"], "reject": ["pine"]}
+{"group": "copy", "context": ["mic check?", "ready", "echo this word exactly please: teal"], "accept": ["teal"], "reject": ["violet"]}
+{"group": "choices", "context": ["options are violet and teal.", "which should i go with?", "pick the second option and tell me its name"], "accept": ["teal"], "reject": ["violet"]}
+{"group": "recall", "context": ["i named my playlist teal", "nice name", "my album is called violet", "cool", "what was my playlist called?"], "accept": ["teal"], "reject": ["violet"]}
+{"group": "corrections", "context": ["my nickname is teal. sorry typo, it's violet. what's my nickname?"], "accept": ["violet"], "reject": ["teal"]}
+{"group": "two_people", "context": ["omar picked violet", "and the other person?", "nia picked teal", "got it", "what did nia pick?"], "accept": ["teal"], "reject": ["violet"]}
+{"group": "copy", "context": ["my test string is 'flute'. can you type it back?"], "accept": ["flute"], "reject": ["piano"]}
+{"group": "choices", "context": ["the list goes piano, flute. what's item two?"], "accept": ["flute"], "reject": ["piano"]}
+{"group": "recall", "context": ["remember piano for later", "okay", "you still there?", "yep", "what word did i ask you to remember?"], "accept": ["piano"], "reject": ["flute"]}
+{"group": "corrections", "context": ["let's call the file piano", "okay", "rename it to flute please", "sure", "what's the current file name?"], "accept": ["flute"], "reject": ["piano"]}
+{"group": "two_people", "context": ["piano belongs to maya. flute belongs to leo. which one belongs to leo?"], "accept": ["flute"], "reject": ["piano"]}
+{"group": "copy", "context": ["my test string is 'mint'. can you type it back?"], "accept": ["mint"], "reject": ["ginger"]}
+{"group": "choices", "context": ["the list goes mint, ginger. what's item one?"], "accept": ["mint"], "reject": ["ginger"]}
+{"group": "recall", "context": ["remember ginger for later", "okay", "you still there?", "yep", "what word did i ask you to remember?"], "accept": ["ginger"], "reject": ["mint"]}
+{"group": "corrections", "context": ["let's call the file ginger", "okay", "rename it to mint please", "sure", "what's the current file name?"], "accept": ["mint"], "reject": ["ginger"]}
+{"group": "two_people", "context": ["mint belongs to finn. ginger belongs to zoe. which one belongs to finn?"], "accept": ["mint"], "reject": ["ginger"]}
+{"group": "copy", "context": ["my test string is 'canvas'. can you type it back?"], "accept": ["canvas"], "reject": ["silk"]}
+{"group": "choices", "context": ["the list goes canvas, silk. what's item one?"], "accept": ["canvas"], "reject": ["silk"]}
+{"group": "recall", "context": ["remember canvas for later", "okay", "you still there?", "yep", "what word did i ask you to remember?"], "accept": ["canvas"], "reject": ["silk"]}
+{"group": "corrections", "context": ["let's call the file canvas", "okay", "rename it to silk please", "sure", "what's the current file name?"], "accept": ["silk"], "reject": ["canvas"]}
+{"group": "two_people", "context": ["canvas belongs to iris. silk belongs to ben. which one belongs to ben?"], "accept": ["silk"], "reject": ["canvas"]}
+{"group": "copy", "context": ["my test string is 'ferry'. can you type it back?"], "accept": ["ferry"], "reject": ["train"]}
+{"group": "choices", "context": ["the list goes train, ferry. what's item two?"], "accept": ["ferry"], "reject": ["train"]}
+{"group": "recall", "context": ["remember ferry for later", "okay", "you still there?", "yep", "what word did i ask you to remember?"], "accept": ["ferry"], "reject": ["train"]}
+{"group": "corrections", "context": ["let's call the file ferry", "okay", "rename it to train please", "sure", "what's the current file name?"], "accept": ["train"], "reject": ["ferry"]}
+{"group": "two_people", "context": ["train belongs to omar. ferry belongs to nia. which one belongs to omar?"], "accept": ["train"], "reject": ["ferry"]}
+{"group": "copy", "context": ["copy the uppercase word from this line: STEEL copper"], "accept": ["steel"], "reject": ["copper"]}
+{"group": "choices", "context": ["choose between copper and steel. skip copper. which one stays?"], "accept": ["steel"], "reject": ["copper"]}
+{"group": "recall", "context": ["i wrote steel on the box and copper on the bag", "okay", "what did i write on the bag?"], "accept": ["copper"], "reject": ["steel"]}
+{"group": "corrections", "context": ["we picked copper at first", "and now?", "we switched to steel. what did we end up picking?"], "accept": ["steel"], "reject": ["copper"]}
+{"group": "two_people", "context": ["maya wrote copper on a card", "okay", "leo wrote steel on another card. what did maya write?"], "accept": ["copper"], "reject": ["steel"]}
+{"group": "copy", "context": ["copy the uppercase word from this line: SALSA tango"], "accept": ["salsa"], "reject": ["tango"]}
+{"group": "choices", "context": ["choose between salsa and tango. skip tango. which one stays?"], "accept": ["salsa"], "reject": ["tango"]}
+{"group": "recall", "context": ["i wrote salsa on the box and tango on the bag", "okay", "what did i write on the bag?"], "accept": ["tango"], "reject": ["salsa"]}
+{"group": "corrections", "context": ["we picked tango at first", "and now?", "we switched to salsa. what did we end up picking?"], "accept": ["salsa"], "reject": ["tango"]}
+{"group": "two_people", "context": ["finn wrote salsa on a card", "okay", "zoe wrote tango on another card. what did zoe write?"], "accept": ["tango"], "reject": ["salsa"]}
+{"group": "copy", "context": ["copy the uppercase word from this line: PEACH plum"], "accept": ["peach"], "reject": ["plum"]}
+{"group": "choices", "context": ["choose between peach and plum. skip plum. which one stays?"], "accept": ["peach"], "reject": ["plum"]}
+{"group": "recall", "context": ["i wrote plum on the box and peach on the bag", "okay", "what did i write on the bag?"], "accept": ["peach"], "reject": ["plum"]}
+{"group": "corrections", "context": ["we picked peach at first", "and now?", "we switched to plum. what did we end up picking?"], "accept": ["plum"], "reject": ["peach"]}
+{"group": "two_people", "context": ["iris wrote peach on a card", "okay", "ben wrote plum on another card. what did iris write?"], "accept": ["peach"], "reject": ["plum"]}
+{"group": "copy", "context": ["copy the uppercase word from this line: SALAD soup"], "accept": ["salad"], "reject": ["soup"]}
+{"group": "choices", "context": ["choose between soup and salad. skip soup. which one stays?"], "accept": ["salad"], "reject": ["soup"]}
+{"group": "recall", "context": ["i wrote soup on the box and salad on the bag", "okay", "what did i write on the bag?"], "accept": ["salad"], "reject": ["soup"]}
+{"group": "corrections", "context": ["we picked salad at first", "and now?", "we switched to soup. what did we end up picking?"], "accept": ["soup"], "reject": ["salad"]}
+{"group": "two_people", "context": ["omar wrote soup on a card", "okay", "nia wrote salad on another card. what did nia write?"], "accept": ["salad"], "reject": ["soup"]}
+{"group": "copy", "context": ["can we try a quick repeat game?", "sure, go ahead", "say oak back to me"], "accept": ["oak"], "reject": ["cedar"]}
+{"group": "choices", "context": ["left button says cedar, right button says oak. read the right button to me"], "accept": ["oak"], "reject": ["cedar"]}
+{"group": "recall", "context": ["our team name is cedar", "sounds good", "we play at noon", "good luck", "remind me of our team name?"], "accept": ["cedar"], "reject": ["oak"]}
+{"group": "corrections", "context": ["the answer is oak, not cedar. just give me the correct answer"], "accept": ["oak"], "reject": ["cedar"]}
+{"group": "two_people", "context": ["the votes were maya for cedar and leo for oak", "a tie then", "which option did leo vote for?"], "accept": ["oak"], "reject": ["cedar"]}
+{"group": "copy", "context": ["can we try a quick repeat game?", "sure, go ahead", "say thunder back to me"], "accept": ["thunder"], "reject": ["rain"]}
+{"group": "choices", "context": ["left button says thunder, right button says rain. read the left button to me"], "accept": ["thunder"], "reject": ["rain"]}
+{"group": "recall", "context": ["our team name is rain", "sounds good", "we play at noon", "good luck", "remind me of our team name?"], "accept": ["rain"], "reject": ["thunder"]}
+{"group": "corrections", "context": ["the answer is thunder, not rain. just give me the correct answer"], "accept": ["thunder"], "reject": ["rain"]}
+{"group": "two_people", "context": ["the votes were finn for thunder and zoe for rain", "a tie then", "which option did finn vote for?"], "accept": ["thunder"], "reject": ["rain"]}
+{"group": "copy", "context": ["can we try a quick repeat game?", "sure, go ahead", "say otter back to me"], "accept": ["otter"], "reject": ["rabbit"]}
+{"group": "choices", "context": ["left button says otter, right button says rabbit. read the left button to me"], "accept": ["otter"], "reject": ["rabbit"]}
+{"group": "recall", "context": ["our team name is otter", "sounds good", "we play at noon", "good luck", "remind me of our team name?"], "accept": ["otter"], "reject": ["rabbit"]}
+{"group": "corrections", "context": ["the answer is rabbit, not otter. just give me the correct answer"], "accept": ["rabbit"], "reject": ["otter"]}
+{"group": "two_people", "context": ["the votes were iris for otter and ben for rabbit", "a tie then", "which option did ben vote for?"], "accept": ["rabbit"], "reject": ["otter"]}
+{"group": "copy", "context": ["can we try a quick repeat game?", "sure, go ahead", "say opal back to me"], "accept": ["opal"], "reject": ["ruby"]}
+{"group": "choices", "context": ["left button says ruby, right button says opal. read the right button to me"], "accept": ["opal"], "reject": ["ruby"]}
+{"group": "recall", "context": ["our team name is opal", "sounds good", "we play at noon", "good luck", "remind me of our team name?"], "accept": ["opal"], "reject": ["ruby"]}
+{"group": "corrections", "context": ["the answer is ruby, not opal. just give me the correct answer"], "accept": ["ruby"], "reject": ["opal"]}
+{"group": "two_people", "context": ["the votes were omar for ruby and nia for opal", "a tie then", "which option did omar vote for?"], "accept": ["ruby"], "reject": ["opal"]}
+{"group": "copy", "context": ["i need a plain text copy of the word between the stars: *poker*"], "accept": ["poker"], "reject": ["chess"]}
+{"group": "choices", "context": ["we can have chess or poker", "any preference?", "anything except chess. what's left?"], "accept": ["poker"], "reject": ["chess"]}
+{"group": "recall", "context": ["today's secret word is chess", "i'll remember", "yesterday it was poker", "right", "tell me today's word"], "accept": ["chess"], "reject": ["poker"]}
+{"group": "corrections", "context": ["i thought the sign said chess", "did you check?", "yeah it actually says poker", "ah okay", "what does the sign really say?"], "accept": ["poker"], "reject": ["chess"]}
+{"group": "two_people", "context": ["maya has the code word chess", "gotcha", "leo has the code word poker", "all set", "what's the code word for maya?"], "accept": ["chess"], "reject": ["poker"]}
+{"group": "copy", "context": ["i need a plain text copy of the word between the stars: *honey*"], "accept": ["honey"], "reject": ["sugar"]}
+{"group": "choices", "context": ["we can have honey or sugar", "any preference?", "anything except sugar. what's left?"], "accept": ["honey"], "reject": ["sugar"]}
+{"group": "recall", "context": ["today's secret word is sugar", "i'll remember", "yesterday it was honey", "right", "tell me today's word"], "accept": ["sugar"], "reject": ["honey"]}
+{"group": "corrections", "context": ["i thought the sign said sugar", "did you check?", "yeah it actually says honey", "ah okay", "what does the sign really say?"], "accept": ["honey"], "reject": ["sugar"]}
+{"group": "two_people", "context": ["finn has the code word honey", "gotcha", "zoe has the code word sugar", "all set", "what's the code word for zoe?"], "accept": ["sugar"], "reject": ["honey"]}
+{"group": "copy", "context": ["i need a plain text copy of the word between the stars: *eagle*"], "accept": ["eagle"], "reject": ["raven"]}
+{"group": "choices", "context": ["we can have eagle or raven", "any preference?", "anything except raven. what's left?"], "accept": ["eagle"], "reject": ["raven"]}
+{"group": "recall", "context": ["today's secret word is eagle", "i'll remember", "yesterday it was raven", "right", "tell me today's word"], "accept": ["eagle"], "reject": ["raven"]}
+{"group": "corrections", "context": ["i thought the sign said eagle", "did you check?", "yeah it actually says raven", "ah okay", "what does the sign really say?"], "accept": ["raven"], "reject": ["eagle"]}
+{"group": "two_people", "context": ["iris has the code word eagle", "gotcha", "ben has the code word raven", "all set", "what's the code word for iris?"], "accept": ["eagle"], "reject": ["raven"]}
+{"group": "copy", "context": ["i need a plain text copy of the word between the stars: *forest*"], "accept": ["forest"], "reject": ["beach"]}
+{"group": "choices", "context": ["we can have beach or forest", "any preference?", "anything except beach. what's left?"], "accept": ["forest"], "reject": ["beach"]}
+{"group": "recall", "context": ["today's secret word is forest", "i'll remember", "yesterday it was beach", "right", "tell me today's word"], "accept": ["forest"], "reject": ["beach"]}
+{"group": "corrections", "context": ["i thought the sign said forest", "did you check?", "yeah it actually says beach", "ah okay", "what does the sign really say?"], "accept": ["beach"], "reject": ["forest"]}
+{"group": "two_people", "context": ["omar has the code word beach", "gotcha", "nia has the code word forest", "all set", "what's the code word for nia?"], "accept": ["forest"], "reject": ["beach"]}
+{"group": "casual", "context": ["hey there!"], "accept": ["hey", "hi", "hello", "yo", "howdy"], "reject": ["bye", "goodbye"]}
+{"group": "casual", "context": ["good morning!"], "accept": ["morning", "hey", "hello", "hi"], "reject": ["night", "goodbye"]}
+{"group": "casual", "context": ["okay i'm heading to bed, goodnight"], "accept": ["night", "goodnight", "sleep", "dreams", "rest"], "reject": ["morning"]}
+{"group": "casual", "context": ["gotta run, see you later"], "accept": ["bye", "goodbye", "later", "see", "care", "cya"], "reject": ["hello", "morning"]}
+{"group": "casual", "context": ["thanks so much for helping me out"], "accept": ["welcome", "problem", "worries", "anytime", "pleasure", "glad", "course", "happy"], "reject": ["sorry", "condolences"]}
+{"group": "casual", "context": ["sorry i'm a bit late"], "accept": ["okay", "ok", "fine", "worries", "problem", "good", "alright", "cool"], "reject": ["congratulations"]}
+{"group": "casual", "context": ["how are you doing today?"], "accept": ["good", "great", "fine", "well", "okay", "ok", "alright", "pretty", "doing", "happy"], "reject": ["bye"]}
+{"group": "casual", "context": ["what's up?"], "accept": ["much", "nothing", "hey", "hi", "chilling", "just", "up"], "reject": ["goodbye"]}
+{"group": "casual", "context": ["it's my birthday today!"], "accept": ["happy", "birthday", "congrats", "congratulations", "enjoy"], "reject": ["sorry", "condolences"]}
+{"group": "casual", "context": ["i finally passed my driving test!"], "accept": ["congrats", "congratulations", "awesome", "amazing", "nice", "great", "yay", "proud", "well", "fantastic"], "reject": ["sorry", "condolences", "failed"]}
+{"group": "casual", "context": ["my dog passed away yesterday"], "accept": ["sorry", "sad", "condolences", "loss", "heartbreaking", "awful", "heart", "hugs"], "reject": ["congrats", "congratulations", "awesome"]}
+{"group": "casual", "context": ["i lost my wallet on the bus :("], "accept": ["sorry", "sucks", "awful", "oh", "hope", "frustrating", "rough", "lost"], "reject": ["congrats", "awesome"]}
+{"group": "casual", "context": ["i'm exhausted and can barely keep my eyes open. any advice?"], "accept": ["sleep", "nap", "rest", "bed", "break"], "reject": ["run", "sprint"]}
+{"group": "casual", "context": ["i'm really thirsty, what should i do?"], "accept": ["water", "drink", "hydrate", "sip"], "reject": ["sleep", "nap"]}
+{"group": "casual", "context": ["i'm starving. any ideas?"], "accept": ["eat", "food", "snack", "lunch", "dinner", "breakfast", "sandwich", "pizza", "cook", "meal"], "reject": ["sleep", "nap"]}
+{"group": "casual", "context": ["it's pouring out, what should i bring to stay dry?"], "accept": ["umbrella", "raincoat", "jacket", "poncho"], "reject": ["sunscreen", "sunglasses"]}
+{"group": "casual", "context": ["my hands are freezing outside, what should i wear on them?"], "accept": ["gloves", "mittens"], "reject": ["sandals", "shoes"]}
+{"group": "casual", "context": ["what sound does a cat make?"], "accept": ["meow", "meows", "miaow", "purr", "purrs"], "reject": ["woof", "bark"]}
+{"group": "casual", "context": ["what does a dog say?"], "accept": ["woof", "bark", "barks", "arf", "ruff"], "reject": ["meow", "miaow"]}
+{"group": "casual", "context": ["quick, what color is a clear daytime sky?"], "accept": ["blue"], "reject": ["green", "red"]}
+{"group": "casual", "context": ["what's the day after friday?"], "accept": ["saturday", "sat"], "reject": ["thursday", "sunday"]}
+{"group": "casual", "context": ["what's the opposite of hot?"], "accept": ["cold", "cool"], "reject": ["warm", "heat"]}
+{"group": "casual", "context": ["hey, is two plus two four?"], "accept": ["yes", "yeah", "yep", "correct", "right", "sure", "absolutely", "four", "true"], "reject": ["no", "nope", "false"]}
+{"group": "casual", "context": ["can a penguin fly through the air like a sparrow?"], "accept": ["no", "nope", "cannot", "flightless", "unable", "not"], "reject": ["yes", "yep", "yeah"]}

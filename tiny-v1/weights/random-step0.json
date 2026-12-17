@@ -1,0 +1,18 @@
+{
+  "d": 320,
+  "layers": 6,
+  "heads": 5,
+  "ctx": 256,
+  "vocab": 8192,
+  "mlp": "gelu",
+  "qk_norm": true,
+  "architecture": "GPT (RoPE, RMSNorm, QK-norm, GELU MLP, tied embeddings)",
+  "params": 9999168,
+  "eot_token_id": 8191,
+  "framework": "mlx",
+  "seed": 4222972474,
+  "steps": 0,
+  "normalization": "N(1, 0.01^2)",
+  "sha256": "6e70841cd2b42d77490398ed2853c7ac2b15dabb3b6fb824489228129a15a366",
+  "bytes": 40001248
+}

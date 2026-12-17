@@ -1,0 +1,18 @@
+[Unit]
+Description=tinyme local Discord client
+After=network-online.target
+
+[Service]
+WorkingDirectory=%h/tinyme/tiny-v2/stage
+EnvironmentFile=%h/.config/tinyme/bot.env
+ExecStart=%h/tinyme/.venv/bin/python bot.py
+Restart=on-failure
+RestartSec=12
+TimeoutStopSec=15
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+LimitCORE=0
+
+[Install]
+WantedBy=default.target

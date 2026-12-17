@@ -1,0 +1,974 @@
+{
+  "v2": {
+    "full": {
+      "overall": {
+        "n": 48,
+        "three": 0.0,
+        "question": 0.6041666666666666,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 48,
+          "three": 0,
+          "matched": 0,
+          "possible": 0,
+          "off": 0,
+          "unknown": 0,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "novel": {
+        "n": 24,
+        "three": 0.0,
+        "question": 0.7083333333333334,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 24,
+          "three": 0,
+          "matched": 0,
+          "possible": 0,
+          "off": 0,
+          "unknown": 0,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "familiar": {
+        "n": 24,
+        "three": 0.0,
+        "question": 0.5,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 24,
+          "three": 0,
+          "matched": 0,
+          "possible": 0,
+          "off": 0,
+          "unknown": 0,
+          "copied": 0,
+          "recombined": 0
+        }
+      }
+    },
+    "original": {
+      "overall": {
+        "n": 48,
+        "three": 0.020833333333333332,
+        "question": 0.5,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 48,
+          "three": 1,
+          "matched": 0,
+          "possible": 0,
+          "off": 1,
+          "unknown": 0,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "novel": {
+        "n": 24,
+        "three": 0.041666666666666664,
+        "question": 0.4166666666666667,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 24,
+          "three": 1,
+          "matched": 0,
+          "possible": 0,
+          "off": 1,
+          "unknown": 0,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "familiar": {
+        "n": 24,
+        "three": 0.0,
+        "question": 0.5833333333333334,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 24,
+          "three": 0,
+          "matched": 0,
+          "possible": 0,
+          "off": 0,
+          "unknown": 0,
+          "copied": 0,
+          "recombined": 0
+        }
+      }
+    },
+    "canonical": {
+      "overall": {
+        "n": 24,
+        "three": 0.0,
+        "question": 0.3333333333333333,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 24,
+          "three": 0,
+          "matched": 0,
+          "possible": 0,
+          "off": 0,
+          "unknown": 0,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "novel": {
+        "n": 12,
+        "three": 0.0,
+        "question": 0.3333333333333333,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 12,
+          "three": 0,
+          "matched": 0,
+          "possible": 0,
+          "off": 0,
+          "unknown": 0,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "familiar": {
+        "n": 12,
+        "three": 0.0,
+        "question": 0.3333333333333333,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 12,
+          "three": 0,
+          "matched": 0,
+          "possible": 0,
+          "off": 0,
+          "unknown": 0,
+          "copied": 0,
+          "recombined": 0
+        }
+      }
+    },
+    "models": 1
+  },
+  "ordinary": {
+    "full": {
+      "overall": {
+        "n": 240,
+        "three": 0.04583333333333333,
+        "question": 0.6375,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 240,
+          "three": 11,
+          "matched": 0,
+          "possible": 0,
+          "off": 10,
+          "unknown": 1,
+          "copied": 4,
+          "recombined": 0
+        }
+      },
+      "novel": {
+        "n": 120,
+        "three": 0.025,
+        "question": 0.6916666666666667,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 120,
+          "three": 3,
+          "matched": 0,
+          "possible": 0,
+          "off": 2,
+          "unknown": 1,
+          "copied": 1,
+          "recombined": 0
+        }
+      },
+      "familiar": {
+        "n": 120,
+        "three": 0.06666666666666667,
+        "question": 0.5833333333333334,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 120,
+          "three": 8,
+          "matched": 0,
+          "possible": 0,
+          "off": 8,
+          "unknown": 0,
+          "copied": 3,
+          "recombined": 0
+        }
+      }
+    },
+    "original": {
+      "overall": {
+        "n": 240,
+        "three": 0.25416666666666665,
+        "question": 0.7625,
+        "meter": 0.016666666666666666,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 240,
+          "three": 61,
+          "matched": 4,
+          "possible": 0,
+          "off": 52,
+          "unknown": 5,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "novel": {
+        "n": 120,
+        "three": 0.25833333333333336,
+        "question": 0.7083333333333334,
+        "meter": 0.03333333333333333,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 120,
+          "three": 31,
+          "matched": 4,
+          "possible": 0,
+          "off": 23,
+          "unknown": 4,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "familiar": {
+        "n": 120,
+        "three": 0.25,
+        "question": 0.8166666666666667,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 120,
+          "three": 30,
+          "matched": 0,
+          "possible": 0,
+          "off": 29,
+          "unknown": 1,
+          "copied": 0,
+          "recombined": 0
+        }
+      }
+    },
+    "canonical": {
+      "overall": {
+        "n": 120,
+        "three": 0.375,
+        "question": 1.0,
+        "meter": 0.03333333333333333,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 120,
+          "three": 45,
+          "matched": 4,
+          "possible": 0,
+          "off": 39,
+          "unknown": 2,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "novel": {
+        "n": 60,
+        "three": 0.43333333333333335,
+        "question": 1.0,
+        "meter": 0.06666666666666667,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 60,
+          "three": 26,
+          "matched": 4,
+          "possible": 0,
+          "off": 21,
+          "unknown": 1,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "familiar": {
+        "n": 60,
+        "three": 0.31666666666666665,
+        "question": 1.0,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 60,
+          "three": 19,
+          "matched": 0,
+          "possible": 0,
+          "off": 18,
+          "unknown": 1,
+          "copied": 0,
+          "recombined": 0
+        }
+      }
+    },
+    "models": 5
+  },
+  "primary": {
+    "full": {
+      "overall": {
+        "n": 240,
+        "three": 0.07083333333333333,
+        "question": 0.7291666666666666,
+        "meter": 0.004166666666666667,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 240,
+          "three": 17,
+          "matched": 1,
+          "possible": 0,
+          "off": 13,
+          "unknown": 3,
+          "copied": 1,
+          "recombined": 0
+        }
+      },
+      "novel": {
+        "n": 120,
+        "three": 0.075,
+        "question": 0.7833333333333333,
+        "meter": 0.008333333333333333,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 120,
+          "three": 9,
+          "matched": 1,
+          "possible": 0,
+          "off": 5,
+          "unknown": 3,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "familiar": {
+        "n": 120,
+        "three": 0.06666666666666667,
+        "question": 0.675,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 120,
+          "three": 8,
+          "matched": 0,
+          "possible": 0,
+          "off": 8,
+          "unknown": 0,
+          "copied": 1,
+          "recombined": 0
+        }
+      }
+    },
+    "original": {
+      "overall": {
+        "n": 240,
+        "three": 0.22083333333333333,
+        "question": 0.7625,
+        "meter": 0.016666666666666666,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 240,
+          "three": 53,
+          "matched": 4,
+          "possible": 0,
+          "off": 46,
+          "unknown": 3,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "novel": {
+        "n": 120,
+        "three": 0.25,
+        "question": 0.6583333333333333,
+        "meter": 0.03333333333333333,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 120,
+          "three": 30,
+          "matched": 4,
+          "possible": 0,
+          "off": 24,
+          "unknown": 2,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "familiar": {
+        "n": 120,
+        "three": 0.19166666666666668,
+        "question": 0.8666666666666667,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 120,
+          "three": 23,
+          "matched": 0,
+          "possible": 0,
+          "off": 22,
+          "unknown": 1,
+          "copied": 0,
+          "recombined": 0
+        }
+      }
+    },
+    "canonical": {
+      "overall": {
+        "n": 120,
+        "three": 0.35,
+        "question": 1.0,
+        "meter": 0.008333333333333333,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 120,
+          "three": 42,
+          "matched": 1,
+          "possible": 0,
+          "off": 41,
+          "unknown": 0,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "novel": {
+        "n": 60,
+        "three": 0.45,
+        "question": 1.0,
+        "meter": 0.016666666666666666,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 60,
+          "three": 27,
+          "matched": 1,
+          "possible": 0,
+          "off": 26,
+          "unknown": 0,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "familiar": {
+        "n": 60,
+        "three": 0.25,
+        "question": 1.0,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 60,
+          "three": 15,
+          "matched": 0,
+          "possible": 0,
+          "off": 15,
+          "unknown": 0,
+          "copied": 0,
+          "recombined": 0
+        }
+      }
+    },
+    "models": 5
+  },
+  "labels": {
+    "full": {
+      "overall": {
+        "n": 240,
+        "three": 0.025,
+        "question": 0.525,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 240,
+          "three": 6,
+          "matched": 0,
+          "possible": 0,
+          "off": 5,
+          "unknown": 1,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "novel": {
+        "n": 120,
+        "three": 0.025,
+        "question": 0.525,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 120,
+          "three": 3,
+          "matched": 0,
+          "possible": 0,
+          "off": 3,
+          "unknown": 0,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "familiar": {
+        "n": 120,
+        "three": 0.025,
+        "question": 0.525,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 120,
+          "three": 3,
+          "matched": 0,
+          "possible": 0,
+          "off": 2,
+          "unknown": 1,
+          "copied": 0,
+          "recombined": 0
+        }
+      }
+    },
+    "original": {
+      "overall": {
+        "n": 240,
+        "three": 0.1375,
+        "question": 0.6,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 240,
+          "three": 33,
+          "matched": 0,
+          "possible": 0,
+          "off": 31,
+          "unknown": 2,
+          "copied": 3,
+          "recombined": 0
+        }
+      },
+      "novel": {
+        "n": 120,
+        "three": 0.175,
+        "question": 0.6416666666666667,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 120,
+          "three": 21,
+          "matched": 0,
+          "possible": 0,
+          "off": 19,
+          "unknown": 2,
+          "copied": 3,
+          "recombined": 0
+        }
+      },
+      "familiar": {
+        "n": 120,
+        "three": 0.1,
+        "question": 0.5583333333333333,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 120,
+          "three": 12,
+          "matched": 0,
+          "possible": 0,
+          "off": 12,
+          "unknown": 0,
+          "copied": 0,
+          "recombined": 0
+        }
+      }
+    },
+    "canonical": {
+      "overall": {
+        "n": 120,
+        "three": 0.175,
+        "question": 0.9583333333333334,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 120,
+          "three": 21,
+          "matched": 0,
+          "possible": 0,
+          "off": 20,
+          "unknown": 1,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "novel": {
+        "n": 60,
+        "three": 0.11666666666666667,
+        "question": 0.9666666666666667,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 60,
+          "three": 7,
+          "matched": 0,
+          "possible": 0,
+          "off": 7,
+          "unknown": 0,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "familiar": {
+        "n": 60,
+        "three": 0.23333333333333334,
+        "question": 0.95,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 60,
+          "three": 14,
+          "matched": 0,
+          "possible": 0,
+          "off": 13,
+          "unknown": 1,
+          "copied": 0,
+          "recombined": 0
+        }
+      }
+    },
+    "models": 5
+  },
+  "state": {
+    "full": {
+      "overall": {
+        "n": 240,
+        "three": 0.06666666666666667,
+        "question": 0.7208333333333333,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 240,
+          "three": 16,
+          "matched": 0,
+          "possible": 0,
+          "off": 12,
+          "unknown": 4,
+          "copied": 4,
+          "recombined": 0
+        }
+      },
+      "novel": {
+        "n": 120,
+        "three": 0.058333333333333334,
+        "question": 0.775,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 120,
+          "three": 7,
+          "matched": 0,
+          "possible": 0,
+          "off": 4,
+          "unknown": 3,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "familiar": {
+        "n": 120,
+        "three": 0.075,
+        "question": 0.6666666666666666,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 120,
+          "three": 9,
+          "matched": 0,
+          "possible": 0,
+          "off": 8,
+          "unknown": 1,
+          "copied": 4,
+          "recombined": 0
+        }
+      }
+    },
+    "original": {
+      "overall": {
+        "n": 240,
+        "three": 0.25,
+        "question": 0.7875,
+        "meter": 0.0125,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 240,
+          "three": 60,
+          "matched": 3,
+          "possible": 0,
+          "off": 52,
+          "unknown": 5,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "novel": {
+        "n": 120,
+        "three": 0.25833333333333336,
+        "question": 0.7333333333333333,
+        "meter": 0.025,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 120,
+          "three": 31,
+          "matched": 3,
+          "possible": 0,
+          "off": 26,
+          "unknown": 2,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "familiar": {
+        "n": 120,
+        "three": 0.24166666666666667,
+        "question": 0.8416666666666667,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 120,
+          "three": 29,
+          "matched": 0,
+          "possible": 0,
+          "off": 26,
+          "unknown": 3,
+          "copied": 0,
+          "recombined": 0
+        }
+      }
+    },
+    "canonical": {
+      "overall": {
+        "n": 120,
+        "three": 0.4083333333333333,
+        "question": 1.0,
+        "meter": 0.016666666666666666,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 120,
+          "three": 49,
+          "matched": 2,
+          "possible": 0,
+          "off": 45,
+          "unknown": 2,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "novel": {
+        "n": 60,
+        "three": 0.5166666666666667,
+        "question": 1.0,
+        "meter": 0.03333333333333333,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 60,
+          "three": 31,
+          "matched": 2,
+          "possible": 0,
+          "off": 28,
+          "unknown": 1,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "familiar": {
+        "n": 60,
+        "three": 0.3,
+        "question": 1.0,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 60,
+          "three": 18,
+          "matched": 0,
+          "possible": 0,
+          "off": 17,
+          "unknown": 1,
+          "copied": 0,
+          "recombined": 0
+        }
+      }
+    },
+    "models": 5
+  },
+  "future": {
+    "full": {
+      "overall": {
+        "n": 240,
+        "three": 0.08333333333333333,
+        "question": 0.725,
+        "meter": 0.004166666666666667,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 240,
+          "three": 20,
+          "matched": 1,
+          "possible": 0,
+          "off": 16,
+          "unknown": 3,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "novel": {
+        "n": 120,
+        "three": 0.09166666666666666,
+        "question": 0.7666666666666667,
+        "meter": 0.008333333333333333,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 120,
+          "three": 11,
+          "matched": 1,
+          "possible": 0,
+          "off": 7,
+          "unknown": 3,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "familiar": {
+        "n": 120,
+        "three": 0.075,
+        "question": 0.6833333333333333,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 120,
+          "three": 9,
+          "matched": 0,
+          "possible": 0,
+          "off": 9,
+          "unknown": 0,
+          "copied": 0,
+          "recombined": 0
+        }
+      }
+    },
+    "original": {
+      "overall": {
+        "n": 240,
+        "three": 0.2375,
+        "question": 0.6916666666666667,
+        "meter": 0.016666666666666666,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 240,
+          "three": 57,
+          "matched": 4,
+          "possible": 0,
+          "off": 51,
+          "unknown": 2,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "novel": {
+        "n": 120,
+        "three": 0.26666666666666666,
+        "question": 0.6333333333333333,
+        "meter": 0.025,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 120,
+          "three": 32,
+          "matched": 3,
+          "possible": 0,
+          "off": 29,
+          "unknown": 0,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "familiar": {
+        "n": 120,
+        "three": 0.20833333333333334,
+        "question": 0.75,
+        "meter": 0.008333333333333333,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 120,
+          "three": 25,
+          "matched": 1,
+          "possible": 0,
+          "off": 22,
+          "unknown": 2,
+          "copied": 0,
+          "recombined": 0
+        }
+      }
+    },
+    "canonical": {
+      "overall": {
+        "n": 120,
+        "three": 0.35,
+        "question": 1.0,
+        "meter": 0.008333333333333333,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 120,
+          "three": 42,
+          "matched": 1,
+          "possible": 0,
+          "off": 41,
+          "unknown": 0,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "novel": {
+        "n": 60,
+        "three": 0.4666666666666667,
+        "question": 1.0,
+        "meter": 0.016666666666666666,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 60,
+          "three": 28,
+          "matched": 1,
+          "possible": 0,
+          "off": 27,
+          "unknown": 0,
+          "copied": 0,
+          "recombined": 0
+        }
+      },
+      "familiar": {
+        "n": 60,
+        "three": 0.23333333333333334,
+        "question": 1.0,
+        "meter": 0.0,
+        "meter_recombined": 0.0,
+        "counts": {
+          "total": 60,
+          "three": 14,
+          "matched": 0,
+          "possible": 0,
+          "off": 14,
+          "unknown": 0,
+          "copied": 0,
+          "recombined": 0
+        }
+      }
+    },
+    "models": 5
+  }
+}

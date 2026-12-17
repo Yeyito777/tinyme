@@ -1,0 +1,100 @@
+{"group":"copy","context":["Say otter back to me."],"accept":["otter"],"reject":["beaver"]}
+{"group":"copy","context":["Could you repeat my friend's name, Clara?"],"accept":["clara"],"reject":[]}
+{"group":"copy","context":["I need to test this mic. Can you say \"plum\"?"],"accept":["plum"],"reject":["pear"]}
+{"group":"copy","context":["Here's your word: velvet. Type it back."],"accept":["velvet"],"reject":[]}
+{"group":"copy","context":["I nearly said oak. Repeat birch instead."],"accept":["birch"],"reject":["oak"]}
+{"group":"copy","context":["What's the word in brackets? [dune]"],"accept":["dune"],"reject":[]}
+{"group":"copy","context":["Can you echo Milo exactly as I wrote it?"],"accept":["milo"],"reject":["miles"]}
+{"group":"copy","context":["Let's play an echo game.","Sounds good!","Thimble. Your turn."],"accept":["thimble"],"reject":[]}
+{"group":"copy","context":["Read this aloud for me: raven."],"accept":["raven"],"reject":["crow"]}
+{"group":"copy","context":["Please send me the word pebble by itself."],"accept":["pebble"],"reject":[]}
+{"group":"copy","context":["Just copy the first name on this list: Iris, Rose."],"accept":["iris"],"reject":["rose"]}
+{"group":"copy","context":["Would you mind writing \"maple\" again?"],"accept":["maple"],"reject":[]}
+{"group":"copy","context":["The word to repeat is toast, not bread."],"accept":["toast"],"reject":["bread"]}
+{"group":"copy","context":["My screen says Hazel. Copy that name for me."],"accept":["hazel"],"reject":[]}
+{"group":"copy","context":["One word, please. Say quilt."],"accept":["quilt"],"reject":[]}
+{"group":"copy","context":["Copy just the word in quotes: \"fig\" or date."],"accept":["fig"],"reject":["date"]}
+{"group":"copy","context":["Echo me: badger!"],"accept":["badger"],"reject":[]}
+{"group":"copy","context":["Please repeat the second name: Noah and Nora."],"accept":["nora"],"reject":["noah"]}
+{"group":"copy","context":["Send back just the word saffron, please."],"accept":["saffron"],"reject":[]}
+{"group":"copy","context":["I'm going to give you two words.","Okay, go ahead.","Drum and flute. Say the first one back."],"accept":["drum"],"reject":["flute"]}
+{"group":"preference","context":["Tea or coffee for a slow morning? Pick one."],"accept":["tea","coffee"],"reject":[]}
+{"group":"preference","context":["Would you rather spend a weekend in the forest or at the beach?"],"accept":["forest","beach"],"reject":[]}
+{"group":"preference","context":["I'm painting the kitchen. Which color gets your vote, blue or green?"],"accept":["blue","green"],"reject":[]}
+{"group":"preference","context":["We can split a pie or a cake.","Both sound good.","Choose one for us and tell me which."],"accept":["pie","cake"],"reject":[]}
+{"group":"preference","context":["If you had to put on some music, would you go with jazz or folk?"],"accept":["jazz","folk"],"reject":[]}
+{"group":"preference","context":["What's your pick for game night? Chess or cards?"],"accept":["chess","cards"],"reject":[]}
+{"group":"preference","context":["I can add one fruit to the smoothie. Do you want peach or mango?"],"accept":["peach","mango"],"reject":[]}
+{"group":"preference","context":["Let's head out of town.","How should we get there?","You decide between the train and the bus."],"accept":["train","bus"],"reject":[]}
+{"group":"preference","context":["Which smells better to you, cedar or pine?"],"accept":["cedar","pine"],"reject":[]}
+{"group":"preference","context":["Our club needs a mascot. Pick either an owl or a fox."],"accept":["owl","fox"],"reject":[]}
+{"group":"preference","context":["The lunch deal comes with soup or salad. Which would you order?"],"accept":["soup","salad"],"reject":[]}
+{"group":"preference","context":["For a simple ring, do you prefer silver or gold?"],"accept":["silver","gold"],"reject":[]}
+{"group":"preference","context":["When would you take photos by the lake, dawn or dusk?"],"accept":["dawn","dusk"],"reject":[]}
+{"group":"preference","context":["You get a year of free lessons. Violin or cello? Tell me your choice."],"accept":["violin","cello"],"reject":[]}
+{"group":"preference","context":["Help me settle something.","Sure, what is it?","Which flavor wins in your book, mint or lemon?"],"accept":["mint","lemon"],"reject":[]}
+{"group":"preference","context":["Choose your footwear for today: boots or sandals?"],"accept":["boots","sandals"],"reject":[]}
+{"group":"preference","context":["If it's up to you, are we watching a comedy or a drama?"],"accept":["comedy","drama"],"reject":[]}
+{"group":"preference","context":["Where should we sit, on the porch or in the garden? You pick."],"accept":["porch","garden"],"reject":[]}
+{"group":"preference","context":["Would you call a little red boat Ruby or Pearl?"],"accept":["ruby","pearl"],"reject":[]}
+{"group":"preference","context":["I'm making pancakes. Want honey on yours, or would you prefer syrup?"],"accept":["honey","syrup"],"reject":[]}
+{"group":"recall","context":["I planted basil in the pot by the window.","Nice spot for an herb.","What did I plant there?"],"accept":["basil"],"reject":["mint"]}
+{"group":"recall","context":["My new kitten goes by Felix.","That's a cute name.","Remind me what I call my kitten."],"accept":["felix"],"reject":["oscar"]}
+{"group":"recall","context":["The choir meets every Wednesday after school.","Got it.","Which day do we sing?"],"accept":["wednesday"],"reject":["friday"]}
+{"group":"recall","context":["Look for a yellow suitcase when we land.","I'll keep an eye out.","What color bag are you looking for?"],"accept":["yellow"],"reject":["black"]}
+{"group":"recall","context":["It was Denver where I grew up.","Thanks for sharing that.","Where did I grow up again?"],"accept":["denver"],"reject":["boston"]}
+{"group":"recall","context":["That little statue on my shelf is carved from marble.","It sounds lovely.","What's the statue made of?"],"accept":["marble"],"reject":["wood"]}
+{"group":"recall","context":["In the top drawer I keep my spare socks.","Okay, I'll remember.","What do I keep in that drawer?"],"accept":["socks"],"reject":["gloves"]}
+{"group":"recall","context":["Our anniversary falls in June.","How nice!","Can you tell me the month of our anniversary?"],"accept":["june"],"reject":["april"]}
+{"group":"recall","context":["The password for our pretend castle is copper.","All right, I'm ready.","Halt! What's the password?"],"accept":["copper"],"reject":["silver"]}
+{"group":"recall","context":["I picked a lily for my mother's birthday.","That's sweet.","Which flower did I choose?"],"accept":["lily"],"reject":["daisy"]}
+{"group":"recall","context":["Squash is the sport I play on weekends.","Sounds like a good workout.","What sport did I tell you I play?"],"accept":["squash"],"reject":["tennis"]}
+{"group":"recall","context":["I've marked our route in violet on the map.","Understood.","Which color marks our route?"],"accept":["violet"],"reject":["orange"]}
+{"group":"recall","context":["My uncle works as a baker in town.","Oh, interesting.","What does my uncle do for a living?"],"accept":["baker"],"reject":["chef"]}
+{"group":"recall","context":["The old radio is up in the attic.","Good to know.","Where should I look for the radio?"],"accept":["attic"],"reject":["cellar"]}
+{"group":"recall","context":["We counted seven seals on the rocks.","What a sight!","How many seals was it? Answer in words."],"accept":["seven"],"reject":["six"]}
+{"group":"recall","context":["My daughter's favorite animal is the panda.","I can see why.","Which animal does she like best?"],"accept":["panda"],"reject":["zebra"]}
+{"group":"recall","context":["An olive tree grows beside our gate.","That sounds beautiful.","What kind of tree did I mention?"],"accept":["olive"],"reject":["grape"]}
+{"group":"recall","context":["If you need a hand, ask for Grace at reception.","Will do.","Who should you ask for?"],"accept":["grace"],"reject":["emma"]}
+{"group":"recall","context":["All I bought at the market was bread.","A quick trip then.","What did I buy?"],"accept":["bread"],"reject":["rice"]}
+{"group":"recall","context":["The room with the balcony faces north.","I see.","Which way does that room face?"],"accept":["north"],"reject":["south"]}
+{"group":"update","context":["My bike is red.","Okay.","I just painted it green.","Nice change.","What color is my bike now?"],"accept":["green"],"reject":["red"]}
+{"group":"update","context":["Put the picnic down for Saturday.","Sure.","Make that Sunday instead. What day is the picnic?"],"accept":["sunday"],"reject":["saturday"]}
+{"group":"update","context":["The nurse was called June.","Got it.","I checked her badge. It was Jane, not June.","Thanks for checking.","What was the nurse's name?"],"accept":["jane"],"reject":["june"]}
+{"group":"update","context":["I'd like an apple, please.","Of course.","Actually I'll have a pear. Which fruit do I want now?"],"accept":["pear"],"reject":["apple"]}
+{"group":"update","context":["I left the ladder in the shed.","Okay.","It's in the garage now. I moved it out of the shed.","Understood.","Where is the ladder?"],"accept":["garage"],"reject":["shed"]}
+{"group":"update","context":["Our team mascot is a lion.","Sounds fierce.","Wait, the lion was last year. This year it's a tiger. What's our current mascot?"],"accept":["tiger"],"reject":["lion"]}
+{"group":"update","context":["We're flying to Paris this winter.","Sounds fun.","Change of plans! Rome is the new destination.","Exciting!","Where are we headed?"],"accept":["rome"],"reject":["paris"]}
+{"group":"update","context":["There are five guests coming.","All right.","Only three can make it after all. In words, how many guests should I expect?"],"accept":["three"],"reject":["five"]}
+{"group":"update","context":["I think the scarf is cotton.","Maybe so.","The tag says silk, so I was wrong about cotton.","Ah, okay.","What fabric is it?"],"accept":["silk"],"reject":["cotton"]}
+{"group":"update","context":["Meet us at the lake.","See you there.","New meeting spot is the river. Where will we meet?"],"accept":["river"],"reject":["lake"]}
+{"group":"update","context":["Friday is my day off.","Good to know.","My schedule changed. Monday is free now and I work Friday.","Thanks for the update.","Which day do I have off now?"],"accept":["monday"],"reject":["friday"]}
+{"group":"update","context":["I forgot to buy salt.","I'll make a note.","Sorry, I meant pepper. We have plenty of salt. What do I still need?"],"accept":["pepper"],"reject":["salt"]}
+{"group":"update","context":["Let's paint a house for the mural.","Good idea.","I'd prefer a barn instead.","That works.","What are we painting then?"],"accept":["barn"],"reject":["house"]}
+{"group":"update","context":["The parrot's name is Polly.","Hello to your parrot!","I misheard. Her name is Molly. What should we call her?"],"accept":["molly"],"reject":["polly"]}
+{"group":"update","context":["The trail starts at the east gate.","Right.","Correction, use the west gate. The east gate is closed.","Got it.","Which gate should we use?"],"accept":["west"],"reject":["east"]}
+{"group":"update","context":["I said the book comes out in spring.","Yes.","The publisher moved it to winter. Which season is the release now?"],"accept":["winter"],"reject":["spring"]}
+{"group":"update","context":["I ordered cherry jam.","Sounds tasty.","They ran out, so I switched to plum.","Fair enough.","What kind of jam am I getting?"],"accept":["plum"],"reject":["cherry"]}
+{"group":"update","context":["My keys are on the desk.","Okay.","Oh, they've fallen onto the floor. Where are they now?"],"accept":["floor"],"reject":["desk"]}
+{"group":"update","context":["I play guitar in the band.","Cool!","These days I play drums. Someone else took over guitar.","I see.","What do I play these days?"],"accept":["drums"],"reject":["guitar"]}
+{"group":"update","context":["That tree is an elm, I think.","Could be.","I looked it up and it's actually an oak. Which tree is it?"],"accept":["oak"],"reject":["elm"]}
+{"group":"roles","context":["Anna baked the bread and Ben made the soup. Who baked the bread?"],"accept":["anna"],"reject":["ben"]}
+{"group":"roles","context":["Mia took photos while Leo filmed the wedding.","Sounds like a busy day.","Who shot the video?"],"accept":["leo"],"reject":["mia"]}
+{"group":"roles","context":["Jack got a letter from Rose. Who sent it?"],"accept":["rose"],"reject":["jack"]}
+{"group":"roles","context":["David lent Sarah his umbrella.","That was kind.","Who was the lender?"],"accept":["david"],"reject":["sarah"]}
+{"group":"roles","context":["The drums were played by Zoe and the piano by Max. Who played piano?"],"accept":["max"],"reject":["zoe"]}
+{"group":"roles","context":["Ella fed the cat. Sam walked the dog. Which person took care of the cat?"],"accept":["ella"],"reject":["sam"]}
+{"group":"roles","context":["Luke drove Ivy to school.","Okay.","Who was the passenger?"],"accept":["ivy"],"reject":["luke"]}
+{"group":"roles","context":["Omar drew a map for Kate to follow. Who drew it?"],"accept":["omar"],"reject":["kate"]}
+{"group":"roles","context":["Lucy washed the dishes and Finn dried them. Who did the drying?"],"accept":["finn"],"reject":["lucy"]}
+{"group":"roles","context":["The winner was Beth. Paul came in second.","Close race!","Who won?"],"accept":["beth"],"reject":["paul"]}
+{"group":"roles","context":["Amy borrowed a tent from Eric. Whose tent was it originally?"],"accept":["eric"],"reject":["amy"]}
+{"group":"roles","context":["Tom is the chef and Jill waits tables. Who serves the food?"],"accept":["jill"],"reject":["tom"]}
+{"group":"roles","context":["Dora bought the tickets and Mike picked the movie.","Sounds like a plan.","Who paid for the tickets?"],"accept":["dora"],"reject":["mike"]}
+{"group":"roles","context":["Adam was taught to swim by Ruby. Who was the teacher?"],"accept":["ruby"],"reject":["adam"]}
+{"group":"roles","context":["Henry wrote the story. Alice drew all the pictures. What's the author's name?"],"accept":["henry"],"reject":["alice"]}
+{"group":"roles","context":["Mark called Lena about the missing bag.","I see.","Who received the call?"],"accept":["lena"],"reject":["mark"]}
+{"group":"roles","context":["At the concert Maya sang while Owen played bass. Who was the bass player?"],"accept":["owen"],"reject":["maya"]}
+{"group":"roles","context":["Peter carried the boxes upstairs. Sue held the door for him. Who moved the boxes?"],"accept":["peter"],"reject":["sue"]}
+{"group":"roles","context":["Dan sold his old car to Rosa.","Got it.","Who bought the car?"],"accept":["rosa"],"reject":["dan"]}
+{"group":"roles","context":["Tess found a watch that belonged to Neil. Who found it?"],"accept":["tess"],"reject":["neil"]}

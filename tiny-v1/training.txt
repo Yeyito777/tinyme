@@ -1,0 +1,112 @@
+NVIDIA A10G 2.11.0+cu130
+english start 12207 val 9.054744720458984
+english 1 loss 9.058 seconds 0.15 tok/s 108488 VRAM 3.47
+english 6 loss 8.9212 seconds 0.52 tok/s 187501 VRAM 3.51
+english 21 loss 7.2351 seconds 1.35 tok/s 255681 VRAM 3.51
+english 51 loss 5.0843 seconds 2.99 tok/s 279647 VRAM 3.51
+english 250 loss 3.294 seconds 13.88 tok/s 295144 VRAM 3.51
+english step 250 val 3.24936
+english 500 loss 2.6361 seconds 28.47 tok/s 287767 VRAM 3.51
+english 750 loss 2.6698 seconds 42.15 tok/s 291559 VRAM 3.51
+english 1000 loss 2.6422 seconds 55.82 tok/s 293493 VRAM 3.51
+english 1250 loss 2.5869 seconds 69.5 tok/s 294665 VRAM 3.51
+english 1500 loss 2.4074 seconds 83.18 tok/s 295454 VRAM 3.51
+english step 1526 val 2.57035
+saved english-1526
+english 1750 loss 2.5268 seconds 97.81 tok/s 293132 VRAM 3.51
+english 2000 loss 2.4228 seconds 111.49 tok/s 293907 VRAM 3.51
+english 2250 loss 2.4481 seconds 125.17 tok/s 294513 VRAM 3.51
+english 2500 loss 2.4141 seconds 138.85 tok/s 295000 VRAM 3.51
+english 2750 loss 2.2697 seconds 152.53 tok/s 295400 VRAM 3.51
+english 3000 loss 2.1511 seconds 166.2 tok/s 295735 VRAM 3.51
+english step 3052 val 2.43435
+saved english-3052
+english 3250 loss 2.3576 seconds 180.82 tok/s 294476 VRAM 3.51
+english 3500 loss 2.2914 seconds 194.5 tok/s 294827 VRAM 3.51
+english 3750 loss 2.379 seconds 208.18 tok/s 295132 VRAM 3.51
+english 4000 loss 2.2213 seconds 221.86 tok/s 295398 VRAM 3.51
+english 4250 loss 2.5319 seconds 235.53 tok/s 295635 VRAM 3.51
+english 4500 loss 2.2448 seconds 249.21 tok/s 295845 VRAM 3.51
+english step 4578 val 2.37007
+saved english-4578
+english 4750 loss 2.3526 seconds 263.83 tok/s 294975 VRAM 3.51
+english 5000 loss 2.2538 seconds 277.51 tok/s 295198 VRAM 3.51
+english 5250 loss 2.1779 seconds 291.19 tok/s 295399 VRAM 3.51
+english 5500 loss 2.2106 seconds 304.86 tok/s 295582 VRAM 3.51
+english 5750 loss 2.5366 seconds 318.54 tok/s 295749 VRAM 3.51
+english 6000 loss 2.2234 seconds 332.22 tok/s 295903 VRAM 3.51
+english step 6104 val 2.32745
+saved english-6104
+english 6250 loss 2.352 seconds 346.84 tok/s 295239 VRAM 3.51
+english 6500 loss 2.3989 seconds 360.51 tok/s 295400 VRAM 3.51
+english 6750 loss 2.3535 seconds 374.19 tok/s 295550 VRAM 3.51
+english 7000 loss 2.1195 seconds 387.87 tok/s 295688 VRAM 3.51
+english 7250 loss 2.4094 seconds 401.54 tok/s 295818 VRAM 3.51
+english 7500 loss 2.1552 seconds 415.22 tok/s 295936 VRAM 3.51
+english step 7630 val 2.29607
+saved english-7630
+english 7750 loss 2.3712 seconds 429.84 tok/s 295399 VRAM 3.51
+english 8000 loss 2.128 seconds 443.52 tok/s 295525 VRAM 3.51
+english 8250 loss 2.1447 seconds 457.2 tok/s 295643 VRAM 3.51
+english 8500 loss 2.3736 seconds 470.88 tok/s 295755 VRAM 3.51
+english 8750 loss 2.2892 seconds 484.55 tok/s 295860 VRAM 3.51
+english 9000 loss 2.2678 seconds 498.23 tok/s 295960 VRAM 3.51
+english step 9156 val 2.27528
+saved english-9156
+english 9250 loss 2.5327 seconds 512.85 tok/s 295509 VRAM 3.51
+english 9500 loss 2.1975 seconds 526.53 tok/s 295612 VRAM 3.51
+english 9750 loss 2.2118 seconds 540.2 tok/s 295710 VRAM 3.51
+english 10000 loss 2.1032 seconds 553.88 tok/s 295803 VRAM 3.51
+english 10250 loss 2.2281 seconds 567.56 tok/s 295891 VRAM 3.51
+english 10500 loss 2.08 seconds 581.24 tok/s 295975 VRAM 3.51
+english step 10682 val 2.19799
+saved english-10682
+english 10750 loss 2.0833 seconds 595.86 tok/s 295587 VRAM 3.51
+english 11000 loss 2.0727 seconds 609.53 tok/s 295674 VRAM 3.51
+english 11250 loss 2.0476 seconds 623.21 tok/s 295758 VRAM 3.51
+english 11500 loss 1.9663 seconds 636.89 tok/s 295838 VRAM 3.51
+english 11750 loss 2.0761 seconds 650.57 tok/s 295914 VRAM 3.51
+english 12000 loss 1.9671 seconds 664.24 tok/s 295987 VRAM 3.51
+english 12207 loss 2.0847 seconds 675.57 tok/s 296046 VRAM 3.51
+english step 12207 val 2.1111
+saved english
+chat start 6103 val 1.745038390159607
+chat 1 loss 1.7258 seconds 0.06 tok/s 292244 VRAM 3.51
+chat 6 loss 1.6569 seconds 0.46 tok/s 213785 VRAM 3.51
+chat 21 loss 1.697 seconds 1.28 tok/s 268620 VRAM 3.51
+chat 51 loss 1.7903 seconds 2.92 tok/s 285911 VRAM 3.51
+chat 250 loss 1.7557 seconds 13.81 tok/s 296597 VRAM 3.51
+chat step 250 val 1.73144
+chat 500 loss 1.692 seconds 27.79 tok/s 294771 VRAM 3.51
+chat 750 loss 1.6953 seconds 41.47 tok/s 296323 VRAM 3.51
+chat 1000 loss 1.7752 seconds 55.15 tok/s 297104 VRAM 3.51
+chat 1250 loss 1.7346 seconds 68.82 tok/s 297573 VRAM 3.51
+chat 1500 loss 1.6862 seconds 82.5 tok/s 297890 VRAM 3.51
+chat step 1526 val 1.67475
+saved chat-1526
+chat 1750 loss 1.6924 seconds 96.52 tok/s 297063 VRAM 3.51
+chat 2000 loss 1.7003 seconds 110.2 tok/s 297361 VRAM 3.51
+chat 2250 loss 1.6405 seconds 123.87 tok/s 297594 VRAM 3.51
+chat 2500 loss 1.5595 seconds 137.55 tok/s 297782 VRAM 3.51
+chat 2750 loss 1.6206 seconds 151.23 tok/s 297935 VRAM 3.51
+chat 3000 loss 1.687 seconds 164.9 tok/s 298064 VRAM 3.51
+chat step 3052 val 1.64048
+saved chat-3052
+chat 3250 loss 1.6238 seconds 178.92 tok/s 297612 VRAM 3.51
+chat 3500 loss 1.6569 seconds 192.59 tok/s 297744 VRAM 3.51
+chat 3750 loss 1.5375 seconds 206.27 tok/s 297859 VRAM 3.51
+chat 4000 loss 1.5667 seconds 219.95 tok/s 297960 VRAM 3.51
+chat 4250 loss 1.6456 seconds 233.63 tok/s 298049 VRAM 3.51
+chat 4500 loss 1.6508 seconds 247.3 tok/s 298128 VRAM 3.51
+chat step 4578 val 1.609
+saved chat-4578
+chat 4750 loss 1.6335 seconds 261.32 tok/s 297815 VRAM 3.51
+chat 5000 loss 1.5899 seconds 274.99 tok/s 297898 VRAM 3.51
+chat 5250 loss 1.5531 seconds 288.67 tok/s 297973 VRAM 3.51
+chat 5500 loss 1.5951 seconds 302.35 tok/s 298040 VRAM 3.51
+chat 5750 loss 1.5643 seconds 316.02 tok/s 298103 VRAM 3.51
+chat 6000 loss 1.5205 seconds 329.7 tok/s 298159 VRAM 3.51
+chat 6103 loss 1.5561 seconds 335.34 tok/s 298181 VRAM 3.51
+chat step 6103 val 1.57232
+saved chat
+DONE

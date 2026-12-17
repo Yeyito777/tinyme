@@ -1,0 +1,5 @@
+# Which action survives a reversal?
+
+The two-action readout followed positive choices more often than cancellations. The two groups contain different original conversations. To test the distinction within each conversation, reuse the 120 fictional two-action offers, leave four of their five turns untouched and replace only the selection. Use “please do the first one and skip the second one” and its counterpart with “do” and “skip” exchanged. Also try the reverse mention order, second then first. The two actions appear in exactly the same order throughout. Verify identical token multisets and two changed verb positions. Both contrasts carry the same intended meaning under a reversal of the order of the ordinal mentions and verbs together.
+
+Evaluate with exactly the previous readout and no refitting on any evaluation examples. The accuracy of the two-way choice, paired accuracy, sensitivity to verb changes, and the greedy three-line and question-mark checks are descriptive. Average over offers and five shuffles. This probes one specific construction and cannot support a general conclusion about negation in language.

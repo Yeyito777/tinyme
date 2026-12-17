@@ -1,0 +1,251 @@
+{
+  "seeds": [
+    719,
+    1291,
+    2137,
+    4441,
+    6151
+  ],
+  "samplers": [
+    8369,
+    10563,
+    14729,
+    17927,
+    20849
+  ],
+  "pilot_candidates": [
+    {
+      "name": "dema",
+      "paired": 0.480144,
+      "sim": 0.99969,
+      "form": 0.277778,
+      "focus": 0.268657,
+      "mode": "ema_reply",
+      "weight": 0.8,
+      "ranks": [
+        2.0,
+        3.5,
+        4.0
+      ]
+    },
+    {
+      "name": "dreply",
+      "paired": 0.480144,
+      "sim": 0.98487,
+      "form": 0.287037,
+      "focus": 0.251244,
+      "mode": "reply",
+      "weight": 0.7,
+      "ranks": [
+        1.0,
+        2.0,
+        5.0
+      ]
+    },
+    {
+      "name": "dstate",
+      "paired": 0.480144,
+      "sim": 1.00729,
+      "form": 0.351852,
+      "focus": 0.288557,
+      "mode": "ema_state",
+      "weight": 0.8,
+      "ranks": [
+        4.0,
+        1.0,
+        2.5
+      ]
+    },
+    {
+      "name": "dnce",
+      "paired": 0.490975,
+      "sim": 1.00695,
+      "form": 0.277778,
+      "focus": 0.300995,
+      "mode": "ema_nce",
+      "weight": 0.17,
+      "ranks": [
+        3.0,
+        3.5,
+        1.0
+      ]
+    },
+    {
+      "name": "ddiff",
+      "paired": 0.472924,
+      "sim": 1.0446,
+      "form": 0.259259,
+      "focus": 0.288557,
+      "mode": "ema_pair",
+      "weight": 1.0,
+      "ranks": [
+        5.0,
+        5.0,
+        2.5
+      ]
+    }
+  ],
+  "selected": {
+    "name": "dnce",
+    "paired": 0.490975,
+    "sim": 1.00695,
+    "form": 0.277778,
+    "focus": 0.300995,
+    "mode": "ema_nce",
+    "weight": 0.17,
+    "ranks": [
+      3.0,
+      3.5,
+      1.0
+    ]
+  },
+  "methods": {
+    "ordinary": {
+      "mode": "ntp",
+      "weight": 0.0,
+      "steps": 960,
+      "depth": 4
+    },
+    "primary": {
+      "mode": "ema_nce",
+      "weight": 0.17,
+      "steps": 960,
+      "depth": 4
+    },
+    "labels": {
+      "mode": "labels",
+      "weight": 0.1,
+      "steps": 960,
+      "depth": 4
+    },
+    "longer": {
+      "mode": "ntp",
+      "weight": 0.0,
+      "steps": 1024,
+      "depth": 4
+    },
+    "state": {
+      "mode": "ema_state",
+      "weight": 0.8,
+      "steps": 960,
+      "depth": 4
+    },
+    "future": {
+      "mode": "ema_reply",
+      "weight": 0.8,
+      "steps": 960,
+      "depth": 4
+    },
+    "placebo": {
+      "mode": "ema_nce_wrong",
+      "weight": 0.17,
+      "steps": 960,
+      "depth": 4
+    }
+  },
+  "names": {
+    "v2": [
+      "v2",
+      "v2sample_2",
+      "v2sample_3",
+      "v2sample_4",
+      "v2sample_5"
+    ],
+    "ordinary": [
+      "m1o",
+      "m2o",
+      "m3o",
+      "m4o",
+      "m5o"
+    ],
+    "primary": [
+      "m1j",
+      "m2j",
+      "m3j",
+      "m4j",
+      "m5j"
+    ],
+    "labels": [
+      "m1l",
+      "m2l",
+      "m3l",
+      "m4l",
+      "m5l"
+    ],
+    "longer": [
+      "m1x",
+      "m2x",
+      "m3x",
+      "m4x",
+      "m5x"
+    ],
+    "state": [
+      "m1s",
+      "m2s",
+      "m3s",
+      "m4s",
+      "m5s"
+    ],
+    "future": [
+      "m1f",
+      "m2f",
+      "m3f",
+      "m4f",
+      "m5f"
+    ],
+    "placebo": [
+      "m1p",
+      "m2p",
+      "m3p",
+      "m4p",
+      "m5p"
+    ]
+  },
+  "order": [
+    [
+      "longer",
+      "ordinary",
+      "future",
+      "primary",
+      "state",
+      "placebo",
+      "labels"
+    ],
+    [
+      "primary",
+      "labels",
+      "state",
+      "longer",
+      "future",
+      "placebo",
+      "ordinary"
+    ],
+    [
+      "labels",
+      "placebo",
+      "state",
+      "primary",
+      "longer",
+      "ordinary",
+      "future"
+    ],
+    [
+      "state",
+      "primary",
+      "ordinary",
+      "longer",
+      "future",
+      "labels",
+      "placebo"
+    ],
+    [
+      "labels",
+      "state",
+      "primary",
+      "ordinary",
+      "future",
+      "placebo",
+      "longer"
+    ]
+  ]
+}

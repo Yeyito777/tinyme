@@ -1,0 +1,42 @@
+{
+  "by_stage": {
+    "pilot": {
+      "runs": 29,
+      "seconds": 1261.2613,
+      "steps": 17040,
+      "supervised_tokens": 6457804,
+      "examples": 886080
+    },
+    "main": {
+      "runs": 35,
+      "seconds": 2072.723,
+      "steps": 33920,
+      "supervised_tokens": 12854531,
+      "examples": 1763840
+    },
+    "followup": {
+      "runs": 21,
+      "seconds": 2008.1054,
+      "steps": 31680,
+      "supervised_tokens": 15050500,
+      "examples": 1647360
+    },
+    "warm": {
+      "runs": 6,
+      "seconds": 155.5404,
+      "steps": 2520,
+      "supervised_tokens": 952702,
+      "examples": 131040
+    }
+  },
+  "inference_parameters": 9999168,
+  "base": "bf96b650b3055986c8ab94b8f1b4c6e6b8dec4439eb465f2a794a055e37bc455",
+  "checkpoints": 91,
+  "files": 169,
+  "kept_bytes": 80002496,
+  "scratch_bytes": 4873102762,
+  "report": "dd8fda0d805c71ae405d8d0d179f8b3fc3ff0e4c223670c161f8d64cbb6743a8",
+  "figure": "878b6d9a211f259480e867977b63e5e63cd216f31562932d256109eec5eda502",
+  "seconds_complete_runs": 5497.6301,
+  "trained_steps": 85160
+}

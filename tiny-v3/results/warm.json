@@ -1,0 +1,443 @@
+{
+  "anchor": {
+    "greedy": {
+      "pending": {
+        "mean": 0.027777777777777776,
+        "groups": {
+          "followthrough": 0.05555555555555555,
+          "actions": 0.0,
+          "ownership": 0.027777777777777776,
+          "instructions": 0.0,
+          "digression": 0.05555555555555555,
+          "corrections": 0.027777777777777776
+        }
+      },
+      "switch": {
+        "mean": 0.00625,
+        "groups": {
+          "history": 0.0,
+          "task_switch": 0.03125,
+          "binding": 0.0,
+          "scope": 0.0,
+          "correction": 0.0
+        }
+      },
+      "mean": 0.017013888888888887,
+      "by_seed": [
+        0.017013888888888887
+      ]
+    },
+    "sample": {
+      "pending": {
+        "mean": 0.027777777777777776,
+        "groups": {
+          "followthrough": 0.05555555555555555,
+          "actions": 0.0,
+          "ownership": 0.0,
+          "instructions": 0.0,
+          "digression": 0.027777777777777776,
+          "corrections": 0.08333333333333333
+        }
+      },
+      "switch": {
+        "mean": 0.00625,
+        "groups": {
+          "history": 0.0,
+          "task_switch": 0.0,
+          "binding": 0.0,
+          "scope": 0.03125,
+          "correction": 0.0
+        }
+      },
+      "mean": 0.017013888888888887,
+      "by_seed": [
+        0.017013888888888887
+      ]
+    },
+    "baseline": {
+      "pending": {
+        "mean": 0.5462962962962963,
+        "groups": {
+          "followthrough": 0.6944444444444444,
+          "actions": 0.5555555555555556,
+          "ownership": 0.5277777777777778,
+          "instructions": 0.3888888888888889,
+          "digression": 0.6111111111111112,
+          "corrections": 0.5
+        }
+      },
+      "switch": {
+        "mean": 0.48125,
+        "groups": {
+          "history": 0.375,
+          "task_switch": 0.5,
+          "binding": 0.46875,
+          "scope": 0.5625,
+          "correction": 0.5
+        }
+      },
+      "mean": 0.5137731481481481,
+      "by_seed": [
+        0.5137731481481481
+      ]
+    },
+    "dm": {
+      "n": 496.0,
+      "token_count": 9787.0,
+      "token_nll": 4.165039,
+      "per_reply_nll": [
+        4.150002,
+        4.151906,
+        4.249474,
+        4.240774
+      ],
+      "preference": 0.530242,
+      "preference_no_history": 0.52621,
+      "margin": 0.001904,
+      "style": {
+        "n": 200.0,
+        "multi": 0.47,
+        "question": 0.14,
+        "lower": 0.515,
+        "repeated_char": 0.085,
+        "words": 6.8,
+        "unique": 0.905,
+        "blocked_or_empty": 0.0
+      },
+      "reference_style": {
+        "n": 200.0,
+        "multi": 0.53,
+        "question": 0.125,
+        "lower": 0.65,
+        "repeated_char": 0.105,
+        "words": 9.02,
+        "unique": 1.0,
+        "blocked_or_empty": 0.0
+      }
+    },
+    "development": {
+      "hit": 0.413357,
+      "paired": 0.263538,
+      "groups": {
+        "copy": 0.283333,
+        "memory": 0.333333,
+        "roles": 0.133333,
+        "switch": 0.216216,
+        "update": 0.333333
+      },
+      "focus": 0.057214,
+      "form": 0.305556,
+      "mean_words": 7.36087,
+      "uniq": 0.3783,
+      "elapsed": 0.99
+    }
+  },
+  "words": {
+    "greedy": {
+      "pending": {
+        "mean": 0.033950617283950615,
+        "groups": {
+          "followthrough": 0.06481481481481481,
+          "actions": 0.0,
+          "ownership": 0.05555555555555555,
+          "instructions": 0.0,
+          "digression": 0.05555555555555555,
+          "corrections": 0.027777777777777776
+        }
+      },
+      "switch": {
+        "mean": 0.0,
+        "groups": {
+          "history": 0.0,
+          "task_switch": 0.0,
+          "binding": 0.0,
+          "scope": 0.0,
+          "correction": 0.0
+        }
+      },
+      "mean": 0.016975308641975308,
+      "by_seed": [
+        0.016203703703703703,
+        0.016203703703703703,
+        0.018518518518518517
+      ]
+    },
+    "sample": {
+      "pending": {
+        "mean": 0.029320987654320986,
+        "groups": {
+          "followthrough": 0.05555555555555555,
+          "actions": 0.0,
+          "ownership": 0.027777777777777776,
+          "instructions": 0.0,
+          "digression": 0.046296296296296294,
+          "corrections": 0.046296296296296294
+        }
+      },
+      "switch": {
+        "mean": 0.0020833333333333333,
+        "groups": {
+          "history": 0.0,
+          "task_switch": 0.0,
+          "binding": 0.010416666666666666,
+          "scope": 0.0,
+          "correction": 0.0
+        }
+      },
+      "mean": 0.01570216049382716,
+      "by_seed": [
+        0.019328703703703702,
+        0.009259259259259259,
+        0.018518518518518517
+      ]
+    },
+    "baseline": {
+      "pending": {
+        "mean": 0.5462962962962963,
+        "groups": {
+          "followthrough": 0.6944444444444444,
+          "actions": 0.5462962962962963,
+          "ownership": 0.5185185185185185,
+          "instructions": 0.4444444444444444,
+          "digression": 0.6203703703703703,
+          "corrections": 0.4537037037037037
+        }
+      },
+      "switch": {
+        "mean": 0.48541666666666666,
+        "groups": {
+          "history": 0.4479166666666667,
+          "task_switch": 0.5208333333333334,
+          "binding": 0.4791666666666667,
+          "scope": 0.4791666666666667,
+          "correction": 0.5
+        }
+      },
+      "mean": 0.5158564814814814,
+      "by_seed": [
+        0.5114583333333333,
+        0.5200231481481481,
+        0.516087962962963
+      ]
+    },
+    "dm": {
+      "n": 496.0,
+      "token_count": 9787.0,
+      "token_nll": 4.1664753333333335,
+      "per_reply_nll": [
+        4.146905666666666,
+        4.148020333333332,
+        4.252100666666666,
+        4.243376333333334
+      ],
+      "preference": 0.5403226666666666,
+      "preference_no_history": 0.5275536666666666,
+      "margin": 0.0011146666666666668,
+      "style": {
+        "n": 200.0,
+        "multi": 0.5233333333333333,
+        "question": 0.08833333333333333,
+        "lower": 0.48333333333333334,
+        "repeated_char": 0.09333333333333334,
+        "words": 6.585,
+        "unique": 0.8733333333333334,
+        "blocked_or_empty": 0.0
+      },
+      "reference_style": {
+        "n": 200.0,
+        "multi": 0.53,
+        "question": 0.125,
+        "lower": 0.65,
+        "repeated_char": 0.105,
+        "words": 9.02,
+        "unique": 1.0,
+        "blocked_or_empty": 0.0
+      }
+    },
+    "development": {
+      "hit": 0.41395933333333335,
+      "paired": 0.261131,
+      "groups": {
+        "copy": 0.2555556666666667,
+        "memory": 0.36111133333333334,
+        "roles": 0.1444443333333333,
+        "switch": 0.216216,
+        "update": 0.31111099999999997
+      },
+      "focus": 0.05721366666666666,
+      "form": 0.3086423333333333,
+      "mean_words": 7.468840666666666,
+      "uniq": 0.4377,
+      "elapsed": 1.11
+    },
+    "ladder": {
+      "aside": 0.083333,
+      "bind": 0.1875,
+      "now": 0.8125,
+      "wait": 0.7222223333333333
+    }
+  },
+  "embedding": {
+    "greedy": {
+      "pending": {
+        "mean": 0.029320987654320986,
+        "groups": {
+          "followthrough": 0.07407407407407407,
+          "actions": 0.0,
+          "ownership": 0.027777777777777776,
+          "instructions": 0.0,
+          "digression": 0.037037037037037035,
+          "corrections": 0.037037037037037035
+        }
+      },
+      "switch": {
+        "mean": 0.0,
+        "groups": {
+          "history": 0.0,
+          "task_switch": 0.0,
+          "binding": 0.0,
+          "scope": 0.0,
+          "correction": 0.0
+        }
+      },
+      "mean": 0.014660493827160493,
+      "by_seed": [
+        0.011574074074074073,
+        0.016203703703703703,
+        0.016203703703703703
+      ]
+    },
+    "sample": {
+      "pending": {
+        "mean": 0.037037037037037035,
+        "groups": {
+          "followthrough": 0.06481481481481481,
+          "actions": 0.0,
+          "ownership": 0.037037037037037035,
+          "instructions": 0.0,
+          "digression": 0.06481481481481481,
+          "corrections": 0.05555555555555555
+        }
+      },
+      "switch": {
+        "mean": 0.004166666666666667,
+        "groups": {
+          "history": 0.0,
+          "task_switch": 0.0,
+          "binding": 0.010416666666666666,
+          "scope": 0.010416666666666666,
+          "correction": 0.0
+        }
+      },
+      "mean": 0.02060185185185185,
+      "by_seed": [
+        0.021643518518518517,
+        0.023148148148148147,
+        0.017013888888888887
+      ]
+    },
+    "baseline": {
+      "pending": {
+        "mean": 0.5324074074074074,
+        "groups": {
+          "followthrough": 0.6296296296296297,
+          "actions": 0.5555555555555556,
+          "ownership": 0.37962962962962965,
+          "instructions": 0.4351851851851852,
+          "digression": 0.6666666666666666,
+          "corrections": 0.5277777777777778
+        }
+      },
+      "switch": {
+        "mean": 0.5020833333333333,
+        "groups": {
+          "history": 0.4375,
+          "task_switch": 0.5729166666666666,
+          "binding": 0.5729166666666666,
+          "scope": 0.4479166666666667,
+          "correction": 0.4791666666666667
+        }
+      },
+      "mean": 0.5172453703703703,
+      "by_seed": [
+        0.5123842592592592,
+        0.5324074074074074,
+        0.5069444444444444
+      ]
+    },
+    "dm": {
+      "n": 496.0,
+      "token_count": 9787.0,
+      "token_nll": 4.180232333333333,
+      "per_reply_nll": [
+        4.162002,
+        4.164006,
+        4.267365,
+        4.257780666666666
+      ],
+      "preference": 0.528226,
+      "preference_no_history": 0.5262096666666666,
+      "margin": 0.0020043333333333332,
+      "style": {
+        "n": 200.0,
+        "multi": 0.5133333333333333,
+        "question": 0.125,
+        "lower": 0.5083333333333333,
+        "repeated_char": 0.12166666666666666,
+        "words": 6.3500000000000005,
+        "unique": 0.9033333333333333,
+        "blocked_or_empty": 0.0
+      },
+      "reference_style": {
+        "n": 200.0,
+        "multi": 0.53,
+        "question": 0.125,
+        "lower": 0.65,
+        "repeated_char": 0.105,
+        "words": 9.02,
+        "unique": 1.0,
+        "blocked_or_empty": 0.0
+      }
+    },
+    "development": {
+      "hit": 0.46149233333333334,
+      "paired": 0.30565566666666666,
+      "groups": {
+        "copy": 0.227778,
+        "memory": 0.3722223333333334,
+        "roles": 0.17777766666666664,
+        "switch": 0.342342,
+        "update": 0.4222223333333333
+      },
+      "focus": 0.060531,
+      "form": 0.30555566666666667,
+      "mean_words": 7.761594333333334,
+      "uniq": 0.4036333333333333,
+      "elapsed": 1.4433333333333334
+    },
+    "ladder": {
+      "aside": 0.06944466666666667,
+      "bind": 0.236111,
+      "now": 0.8055556666666667,
+      "wait": 0.6736113333333332
+    }
+  },
+  "outputs_checked": 14504,
+  "difference": {
+    "delta": -0.0023148148148148147,
+    "lo": -0.011574074074074075,
+    "hi": 0.006172839506172839,
+    "directions": 0,
+    "each": [
+      -0.004629629629629629,
+      0.0,
+      -0.0023148148148148147
+    ],
+    "n": 3,
+    "leave_one_out": [
+      -0.0011574074074074073,
+      -0.003472222222222222,
+      -0.0023148148148148147
+    ]
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "v2": {
+    "n": 288.0,
+    "actions": {
+      "advice": 0.708333,
+      "guess": 0.708333,
+      "joke": 0.041667,
+      "poem": 0.5,
+      "question": 0.375,
+      "story": 0.416667
+    },
+    "class23": 0.232639,
+    "class6": 0.458333,
+    "joint": 0.993056,
+    "pair6": 0.180556,
+    "frequency": {
+      "familiar": 0.493056,
+      "novel": 0.423611
+    },
+    "old28": 0.107143,
+    "old28full": 0.035714,
+    "greedy": {
+      "poem": {
+        "hit": 0.0,
+        "false_positive": 0.0,
+        "strict": 0.0
+      },
+      "question": {
+        "hit": 0.604167,
+        "false_positive": 0.425,
+        "strict": 0.166667
+      },
+      "same": 0.180556
+    },
+    "sample": {
+      "poem": {
+        "hit": 0.041667,
+        "false_positive": 0.016667,
+        "strict": 0.041667
+      },
+      "question": {
+        "hit": 0.375,
+        "false_positive": 0.3625,
+        "strict": 0.208333
+      },
+      "same": 0.034722
+    },
+    "n_models": 1
+  },
+  "ordinary": {
+    "n": 288.0,
+    "actions": {
+      "advice": 0.8749998,
+      "guess": 0.9750002,
+      "joke": 0.9291668,
+      "poem": 0.9833335999999999,
+      "question": 0.85,
+      "story": 0.9958334000000001
+    },
+    "class23": 0.8611112000000001,
+    "class6": 0.9347222000000001,
+    "joint": 1.0,
+    "pair6": 0.8777777999999999,
+    "frequency": {
+      "familiar": 0.9458332,
+      "novel": 0.9236112000000001
+    },
+    "old28": 0.4785716,
+    "old28full": 0.29285700000000003,
+    "greedy": {
+      "poem": {
+        "hit": 0.0458334,
+        "false_positive": 0.0008334,
+        "strict": 0.0458334
+      },
+      "question": {
+        "hit": 0.6374998,
+        "false_positive": 0.26166659999999997,
+        "strict": 0.4833332
+      },
+      "same": 0.0402778
+    },
+    "sample": {
+      "poem": {
+        "hit": 0.0374998,
+        "false_positive": 0.0091666,
+        "strict": 0.0374998
+      },
+      "question": {
+        "hit": 0.5416666,
+        "false_positive": 0.3,
+        "strict": 0.3708334
+      },
+      "same": 0.0
+    },
+    "n_models": 5
+  },
+  "primary": {
+    "n": 288.0,
+    "actions": {
+      "advice": 0.95,
+      "guess": 0.7875,
+      "joke": 0.9916668,
+      "poem": 1.0,
+      "question": 0.9083336,
+      "story": 1.0
+    },
+    "class23": 0.8791665999999999,
+    "class6": 0.9395831999999998,
+    "joint": 1.0,
+    "pair6": 0.8819442000000001,
+    "frequency": {
+      "familiar": 0.9458332,
+      "novel": 0.9333334000000001
+    },
+    "old28": 0.4571428,
+    "old28full": 0.2785714,
+    "greedy": {
+      "poem": {
+        "hit": 0.0708334,
+        "false_positive": 0.0025001999999999997,
+        "strict": 0.0708334
+      },
+      "question": {
+        "hit": 0.7291668,
+        "false_positive": 0.205,
+        "strict": 0.5875
+      },
+      "same": 0.0375
+    },
+    "sample": {
+      "poem": {
+        "hit": 0.0625,
+        "false_positive": 0.0125002,
+        "strict": 0.0625
+      },
+      "question": {
+        "hit": 0.6083334,
+        "false_positive": 0.24,
+        "strict": 0.46666660000000004
+      },
+      "same": 0.0
+    },
+    "n_models": 5
+  },
+  "labels": {
+    "n": 288.0,
+    "actions": {
+      "advice": 0.9333334000000001,
+      "guess": 0.9583332,
+      "joke": 0.9916668,
+      "poem": 0.9791665999999999,
+      "question": 0.9250001999999998,
+      "story": 1.0
+    },
+    "class23": 0.8770834000000001,
+    "class6": 0.9645834000000001,
+    "joint": 1.0,
+    "pair6": 0.9333334000000001,
+    "frequency": {
+      "familiar": 0.9722224,
+      "novel": 0.9569443999999999
+    },
+    "old28": 0.5285713999999999,
+    "old28full": 0.3142858,
+    "greedy": {
+      "poem": {
+        "hit": 0.025,
+        "false_positive": 0.0066668000000000005,
+        "strict": 0.025
+      },
+      "question": {
+        "hit": 0.525,
+        "false_positive": 0.18250000000000002,
+        "strict": 0.41250019999999993
+      },
+      "same": 0.0333334
+    },
+    "sample": {
+      "poem": {
+        "hit": 0.04583360000000001,
+        "false_positive": 0.0041666,
+        "strict": 0.04583360000000001
+      },
+      "question": {
+        "hit": 0.4125,
+        "false_positive": 0.21833339999999998,
+        "strict": 0.30416679999999996
+      },
+      "same": 0.0069440000000000005
+    },
+    "n_models": 5
+  },
+  "state": {
+    "n": 288.0,
+    "actions": {
+      "advice": 0.9458332,
+      "guess": 0.9458334,
+      "joke": 0.9708334000000001,
+      "poem": 0.9958334000000001,
+      "question": 0.9041666000000002,
+      "story": 1.0
+    },
+    "class23": 0.8930556,
+    "class6": 0.9604168,
+    "joint": 1.0,
+    "pair6": 0.9222225999999999,
+    "frequency": {
+      "familiar": 0.9625,
+      "novel": 0.9583333999999999
+    },
+    "old28": 0.4857142,
+    "old28full": 0.2714284,
+    "greedy": {
+      "poem": {
+        "hit": 0.0666668,
+        "false_positive": 0.0033334000000000003,
+        "strict": 0.0666668
+      },
+      "question": {
+        "hit": 0.7208334,
+        "false_positive": 0.20166660000000003,
+        "strict": 0.5916667999999999
+      },
+      "same": 0.0347224
+    },
+    "sample": {
+      "poem": {
+        "hit": 0.0708334,
+        "false_positive": 0.0125,
+        "strict": 0.0708334
+      },
+      "question": {
+        "hit": 0.6333332,
+        "false_positive": 0.2508332,
+        "strict": 0.4958334
+      },
+      "same": 0.0
+    },
+    "n_models": 5
+  },
+  "future": {
+    "n": 288.0,
+    "actions": {
+      "advice": 0.9375,
+      "guess": 0.8958332,
+      "joke": 0.9708334000000001,
+      "poem": 0.9916668,
+      "question": 0.8583332,
+      "story": 1.0
+    },
+    "class23": 0.888889,
+    "class6": 0.942361,
+    "joint": 1.0,
+    "pair6": 0.8874998,
+    "frequency": {
+      "familiar": 0.9527776000000001,
+      "novel": 0.9319448000000001
+    },
+    "old28": 0.45,
+    "old28full": 0.3,
+    "greedy": {
+      "poem": {
+        "hit": 0.083333,
+        "false_positive": 0.0041668,
+        "strict": 0.083333
+      },
+      "question": {
+        "hit": 0.725,
+        "false_positive": 0.2449998,
+        "strict": 0.5916669999999999
+      },
+      "same": 0.0333332
+    },
+    "sample": {
+      "poem": {
+        "hit": 0.1,
+        "false_positive": 0.0058336,
+        "strict": 0.1
+      },
+      "question": {
+        "hit": 0.5833332,
+        "false_positive": 0.2841666,
+        "strict": 0.43333320000000003
+      },
+      "same": 0.0
+    },
+    "n_models": 5
+  }
+}

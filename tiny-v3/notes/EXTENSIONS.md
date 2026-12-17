@@ -1,0 +1,5 @@
+# Sensitivity to extra training
+
+After inspecting the first seed, the main tests looked far harder than the pilot. A short continuation could mask slower improvements. Run the preselected predictor (EMA + contrastive reply loss 0.17) and ordinary continuation at three times the number of updates, using the same underlying corpus, with 3 matched fresh shuffles. Use 2,880 steps from v2, seeds 7103, 8731 and 9209 and inference seeds 23057, 24953 and 31657. Repeating the data investigates undertraining and template memorization, not the effect of collecting a larger corpus. Report separately, without new selection or pooling with the frozen results. Only consider another independent study if the longer result would reverse the decision.
+
+The original 24 prepared examples per haiku scenario are decoding draws, not 24 independent prompts. Contrasts across language tasks are descriptive. The study is a continuation of the existing model. It cannot measure sample efficiency of training a different family from scratch.

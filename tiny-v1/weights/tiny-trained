@@ -1,0 +1,84 @@
+#!/usr/bin/env python3
+import json
+from pathlib import Path
+import re
+import readline
+import sys
+import mlx.core as mx
+from model import GPT, KVCache, sample_next
+from tok import BPE
+
+root = Path(__file__).resolve().parent
+cfg = json.loads((root / 'config.json').read_text())
+tok = BPE.load(root / 'tokenizer.json')
+net = GPT(**{k:cfg[k] for k in ('vocab','d','layers','heads','mlp','qk_norm')})
+net.load_weights(str(root / 'model.safetensors'))
+start = [tok.eot] + tok.encode('One day, I sat down to talk with my friend Tiny.\n')
+budget = cfg['ctx'] - len(start) - 56
+
+def prompt(history, message):
+    message = message.translate(str.maketrans({'"':"'", '“':"'",'”':"'"}))
+    message = message[:1].upper() + message[1:]
+    if message[-1] not in '.!?':
+        message += '.'
+    prefix = 'I asked' if message.endswith('?') else 'I said'
+    turn = tok.encode(f'{prefix}, "{message}"\nTiny replied, "')
+    if len(turn) > budget:
+        turn = tok.encode(f'{prefix}, "...') + turn[-(budget-10):]
+    while history and sum(map(len,history)) + len(turn) > budget:
+        history.pop(0)
+    return start + sum(history, []) + turn, turn
+
+def reply(ids):
+    cache = [KVCache() for _ in net.blocks]
+    result = []
+    for _ in range(54):
+        scores = net(mx.array([ids]), cache)[:, -1, :]
+        t = sample_next(scores, 0.82, 40).item()
+        if t == tok.eot:
+            break
+        result.append(t)
+        text = tok.decode(result)
+        if re.search(r'["“”\r\n]', text):
+            break
+        ids = [t]
+    text = re.split(r'["“”\r\n]', tok.decode(result))[0]
+    text = ''.join(c for c in text if c.isprintable()).strip()
+    if text.endswith(','):
+        text = text[:-1] + '.'
+    if len(result) == 54 and text and text[-1] not in '.!?':
+        end = max(text.rfind(c) for c in '.!?')
+        text = text[:end+1] if end >= 0 else text + '…'
+    return text
+
+def main():
+    history = []
+    recent = []
+    tty = sys.stdin.isatty()
+    while True:
+        try:
+            message = input('you   ' if tty else '').strip()
+            if message in ('/quit','/exit'):
+                break
+            if message == '/reset':
+                history.clear()
+                recent.clear()
+                continue
+            if not message:
+                continue
+            ids, turn = prompt(history, message)
+            for _ in range(3):
+                answer = reply(ids)
+                if answer and answer not in recent:
+                    break
+            answer = answer or '…'
+            print('tiny  ' + answer, flush=True)
+            recent = (recent + [answer])[-3:]
+            history.append(turn + tok.encode(answer + '"\n'))
+        except (EOFError, KeyboardInterrupt):
+            if tty:
+                print()
+            break
+
+if __name__ == '__main__':
+    main()

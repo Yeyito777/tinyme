@@ -1,0 +1,19 @@
+{
+  "diagnostic_sets": 36,
+  "series": {
+    "intent": 26,
+    "cue": 26,
+    "personal": 16,
+    "fresh": 11,
+    "twoacts": 11,
+    "verbs": 11,
+    "rerank": 6,
+    "lower": 10,
+    "forecast": 10,
+    "alternatives": 5
+  },
+  "assets": 109,
+  "runs": 21,
+  "outputs": 43512,
+  "unique": 15271
+}
