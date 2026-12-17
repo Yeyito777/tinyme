@@ -36,7 +36,7 @@ The decoder has **9,999,168 parameters**, six layers, five attention heads, widt
 
 | Stage | What happened | Files |
 | --- | --- | --- |
-| V1 | Started from random weights, trained on English, then dialogue. A separate private pass adapted the voice. | [Training and validation](tiny-v1/README.md) · [PyTorch model](tiny-v1/code/network.py) |
+| V1 | Started from random weights, trained on English, then dialogue. A separate private pass adapted the voice. | [Training and validation](tiny-v1/README.md) · [PyTorch model](tiny-v1/code/network.py) · [Early interventions](tiny-v1/v2-eval/README.md) |
 | V2 | Continued training with conversational examples, corrections, role binding, and personal replay. Added branching conversations in Discord. | [Curricula and evaluation](tiny-v2/README.md) · [Bot](tiny-v2/stage/README.md) |
 | V3 | Compared ordinary continuation with JEPA-style objectives and controls. The 91 completed runs include 29 pilots, 35 main runs and 27 follow-ups. | [Study](tiny-v3/README.md) · [Protocol](tiny-v3/PROTOCOL.md) · [Results](tiny-v3/results/) |
 

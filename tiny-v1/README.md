@@ -27,6 +27,8 @@ python code/train.py
 python code/eval.py out/chat.safetensors
 ```
 
+The [data manifest](DATA.sha256) identifies the original three source downloads and the four resulting training and validation arrays. Check from the data directory with `sha256sum -c ../DATA.sha256` after packing.
+
 The MLX scripts use the original flat installation layout. The parent of the runtime's `v1/` folder contains the four fetched model and tokenizer files and `random-step0.safetensors`. Copy the console, fit and recall scripts into that runtime's `v1/` folder alongside the dialogue and English checkpoints. The private stage also needs your own local masked training and validation windows.
 
 
@@ -49,3 +51,7 @@ The original training used a temporary A10G. Provider-specific provisioning and 
 The private stage used 4,266 windows from the training split and 529 validation windows. The last checkpoint at step 267 had the lowest validation loss. The fixed puppy-name diagnostic got 0/20, 2/20 and 0/20 respectively. This is a narrow repetition test using two phrasings, not an overall intelligence score. See code/recall.py. The sampled output can be disjointed, repetitive, or offensive. Tiny Me uses temperature 0.67 by default, with a limit of three messages per reply. Tiny English and Tiny Chat use 0.78.
 
 The public training log is [training.txt](training.txt). No personal checkpoint or private training windows are published.
+
+## Early experiments
+
+See [the V1 baseline and attention interventions](v2-eval/README.md) for the measurements that motivated V2. The [historical Discord client](stage/) is included for offline work only.
